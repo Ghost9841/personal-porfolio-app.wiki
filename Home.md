@@ -28,11 +28,10 @@ This project aims to create a modern, professional portfolio that stands out in 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/AakashSubedi/your-repo-name.git
-Navigate to the project directory:
-bash
-Copy code
-cd your-repo-name
+   git clone https://github.com/AakashSubedi/personal-portfolio-app.git
+2. Navigate to the project directory:
+   ```bash
+   cd your-repo-name
 Install dependencies:
 bash
 Copy code
