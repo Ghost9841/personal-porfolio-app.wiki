@@ -32,11 +32,10 @@ This project aims to create a modern, professional portfolio that stands out in 
 2. Navigate to the project directory:
    ```bash
    cd your-repo-name
-Install dependencies:
-bash
-Copy code
-npm install
-Run the development server:
-bash
-Copy code
-npm run dev
+3. Install dependencies:
+   ```bash
+   npm install
+4. Run the development server:
+   ```bash
+   npm run dev
+<br>
