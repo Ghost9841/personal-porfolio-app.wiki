@@ -6,7 +6,7 @@
 ## Description: A visually stunning portfolio built using Next.js, Tailwind CSS, and Framer Motion, showcasing Aakash Subedi’s skills, projects, and experience.
 
 **Table of Contents**
-* [Introduction](https://github.com/Ghost9841/personal-porfolio-app/wiki/_new#introduction)<br>
+* [Introduction](https://github.com/Ghost9841/personal-porfolio-app/wiki/introduction)<br>
 * [Technologies Used](https://github.com/Ghost9841/personal-porfolio-app/wiki/_new#technologies-used)<br>
 * [Setup Instructions](https://github.com/Ghost9841/personal-porfolio-app/wiki/_new#setup-instructions)<br>
 * [Features](https://github.com/Ghost9841/personal-porfolio-app/wiki/_new#features)<br>
