@@ -47,3 +47,12 @@ Open your browser and visit
   http://localhost:3000
 </span> 
 to see the project in action.
+
+**Features**
+* Responsive Design: Works seamlessly on all devices.
+* Animations: Smooth transitions and animations using Framer Motion.
+* Dark Mode: Optional dark mode for better accessibility.
+* Optimized Images: Fast-loading images using Next.js's image optimization features.
+* Google Fonts Integration: Easy use of custom fonts for improved typography.
+**Demo**
+Live Demo: _Coming Soon_
