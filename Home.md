@@ -53,8 +53,7 @@ to see the project in action.
 * Animations: Smooth transitions and animations using Framer Motion.
 * Dark Mode: Optional dark mode for better accessibility.
 * Optimized Images: Fast-loading images using Next.js's image optimization features.
-* Google Fonts Integration: Easy use of custom fonts for improved typography.
-<br>
+* Google Fonts Integration: Easy use of custom fonts for improved typography.<br>
 **Demo**
 Live Demo: _Coming Soon_
 <br>
