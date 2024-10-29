@@ -13,3 +13,31 @@
 * [Demo](https://github.com/Ghost9841/personal-porfolio-app/wiki/_new#demo)<br>
 * [Contributing](https://github.com/Ghost9841/personal-porfolio-app/wiki/_new#contributing)<br>
 * [Acknowledgments](https://github.com/Ghost9841/personal-porfolio-app/wiki/_new#acknowledgments)<br>
+
+**Introduction**
+This project aims to create a modern, professional portfolio that stands out in the job market. It utilizes advanced web development tools to ensure an engaging user experience.
+
+**Technologies Used**
+* Next.js: A powerful React framework for server-side rendering and static site generation.
+* Tailwind CSS: A utility-first CSS framework for rapid UI development.
+* Framer Motion: A library for creating animations in React applications.
+* JavaScript: The programming language used for logic and interactivity.
+* ESLint: A tool for identifying and fixing problems in JavaScript code.
+
+**Setup Instructions**
+1. Clone the repository:
+```bash
+Copy code
+git clone https://github.com/AakashSubedi/your-repo-name.git```
+Navigate to the project directory:
+bash
+Copy code
+cd your-repo-name
+Install dependencies:
+bash
+Copy code
+npm install
+Run the development server:
+bash
+Copy code
+npm run dev
