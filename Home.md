@@ -54,8 +54,8 @@ to see the project in action.
 * Dark Mode: Optional dark mode for better accessibility.
 * Optimized Images: Fast-loading images using Next.js's image optimization features.
 * Google Fonts Integration: Easy use of custom fonts for improved typography.<br>
-<br>
-**Demo**
+
+### Demo
 Live Demo: _Coming Soon_
 <br>
 **Contributing**
