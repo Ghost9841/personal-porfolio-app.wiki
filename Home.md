@@ -24,7 +24,7 @@ This project aims to create a modern, professional portfolio that stands out in 
 * JavaScript: The programming language used for logic and interactivity.
 * ESLint: A tool for identifying and fixing problems in JavaScript code.
 
-### Setup Instructions
+**Setup Instructions**
 
 1. **Clone the repository:**
    ```bash
@@ -39,3 +39,11 @@ This project aims to create a modern, professional portfolio that stands out in 
    ```bash
    npm run dev
 <br>
+
+**Viewing the Project**
+
+Open your browser and visit 
+<span style="background-color: rgba(0, 0, 0, 0.1); padding: 2px 5px; border-radius: 3px; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);">
+  http://localhost:3000
+</span> 
+to see the project in action.
