@@ -24,11 +24,11 @@ This project aims to create a modern, professional portfolio that stands out in 
 * JavaScript: The programming language used for logic and interactivity.
 * ESLint: A tool for identifying and fixing problems in JavaScript code.
 
-**Setup Instructions**
-1. Clone the repository:
-```bash
-Copy code
-git clone https://github.com/AakashSubedi/your-repo-name.git```
+### Setup Instructions
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/AakashSubedi/your-repo-name.git
 Navigate to the project directory:
 bash
 Copy code
