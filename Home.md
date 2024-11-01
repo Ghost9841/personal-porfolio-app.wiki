@@ -56,7 +56,7 @@ to see the project in action.
 * Google Fonts Integration: Easy use of custom fonts for improved typography.<br>
 
 ### Demo
-Live Demo: _Coming Soon_
+Live Demo: https://ghost9841.github.io/personal-porfolio-app/html.index
 <br>
 **Contributing**
 If you want to contribute to this project, feel free to fork the repository and create a pull request. Any help is appreciated!
