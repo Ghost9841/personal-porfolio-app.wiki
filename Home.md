@@ -1,4 +1,4 @@
-# Welcome to the personal-porfolio-app wiki!
+# Welcome to the Aakash Subedi Portfolio Website Wiki!
 
 ### Project Overview
 ### Title: New Next.js Portfolio Website of Aakash Subedi
